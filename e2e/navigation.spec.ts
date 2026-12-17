@@ -100,7 +100,7 @@ test.describe("CV download", () => {
     const spanishDownload = await spanishDownloadPromise;
 
     expect(spanishDownload.suggestedFilename()).toBe(
-      "Daniel_Di_Salvo_Senior_Frontend_Engineer_ES.pdf",
+      "Daniel_Di_Salvo_Senior_Software_Engineer-ES.pdf",
     );
   });
 });

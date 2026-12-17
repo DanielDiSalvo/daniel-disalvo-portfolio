@@ -8,8 +8,8 @@ const Hero = async () => {
 
   const cvHref =
     locale === "es"
-      ? "/Daniel_Di_Salvo_Senior_Frontend_Engineer_ES.pdf"
-      : "/Daniel_Di_Salvo_Senior_Frontend_Engineer_EN.pdf";
+      ? "/Daniel_Di_Salvo_Senior_Software_Engineer-ES.pdf"
+      : "/Daniel_Di_Salvo_Senior_Software_Engineer-EN.pdf";
 
   return (
     <section className="mx-auto max-w-7xl px-6 py-20 sm:py-24 lg:py-32">
